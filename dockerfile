@@ -1,4 +1,4 @@
-FROM python:3.14.10-bookworm@sha256:d6bb57cfadfb8917f28e7e6f21640f4943a681edf79fb5ca5b1abccb60c45787
+FROM python:3.15.3-bookworm@sha256:24821a1f4b9c4e486aa3f4229dee2c509587aa71e52141ed8bb7aca96f83ab14
 
 WORKDIR "/var/task"
 
